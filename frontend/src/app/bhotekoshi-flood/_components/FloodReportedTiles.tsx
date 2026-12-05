@@ -27,7 +27,7 @@ const T = {
   withFigures: { en: 'With damage figures', ne: 'क्षति तथ्यांक भएका' },
   awaiting: { en: 'Still awaiting figures', ne: 'तथ्यांक कुर्दै' },
   deaths: { en: 'Deaths recorded', ne: 'मृत्यु दर्ता' },
-  missing: { en: 'Uncontacted (official toll)', ne: 'सम्पर्कविहीन (आधिकारिक)' },
+  missing: { en: 'Still uncontacted', ne: 'अझै सम्पर्कविहीन' },
   injured: { en: 'Injured recorded', ne: 'घाइते दर्ता' },
   heli: { en: 'Rescued by air', ne: 'हवाई उद्धार' },
   deployed: { en: 'Personnel deployed', ne: 'परिचालित जनशक्ति' },

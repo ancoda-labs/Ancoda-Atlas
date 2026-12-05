@@ -99,6 +99,18 @@ class TestShouldOverlay:
         live = {"id": "uncontacted", "total": 100, "items": [{"value": 100}]}
         assert should_overlay({"id": "uncontacted", "total": 400}, live) is True
 
+    def test_a_cut_list_does_not_accept_the_older_higher_board(self):
+        """The cabinet cut the missing list to 1,370. The bulletin still heads
+        the pre-declaration 5,285. That older board must not paint back over it."""
+        live = {"id": "uncontacted", "total": 5285, "items": [{"value": 5285}]}
+        reviewed = {"id": "uncontacted", "total": 1370, "do_not_raise": True}
+        assert should_overlay(reviewed, live) is False
+
+    def test_a_cut_list_still_accepts_a_lower_figure(self):
+        live = {"id": "uncontacted", "total": 100, "items": [{"value": 100}]}
+        reviewed = {"id": "uncontacted", "total": 1370, "do_not_raise": True}
+        assert should_overlay(reviewed, live) is True
+
 
 class TestMergeSitrep:
     def _reviewed(self):

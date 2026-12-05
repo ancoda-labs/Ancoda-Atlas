@@ -240,7 +240,7 @@ function BreakdownCard({ breakdown, lang }: { breakdown: SitrepBreakdown; lang: 
 
 const PEOPLE_IDS = ['deaths', 'injured', 'uncontacted'];
 const RESPONSE_IDS = ['deployed', 'air-rescue'];
-const SEPARATE_IDS = ['police-treated', 'tourists', 'security-uncontacted', 'timure-customs'];
+const SEPARATE_IDS = ['bodies-recovered', 'police-treated', 'tourists', 'security-uncontacted', 'timure-customs'];
 
 function pickBreakdowns(sitrep: SitrepContent, ids: string[]): SitrepBreakdown[] {
   const byId = new Map((sitrep.breakdowns || []).map(b => [b.id, b]));

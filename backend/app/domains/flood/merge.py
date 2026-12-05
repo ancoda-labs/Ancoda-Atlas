@@ -34,11 +34,14 @@ def should_overlay(
 ) -> bool:
     """Whether a live panel is safe to lay over the reviewed group of the same id.
 
-    Deaths never go down. This disaster's toll is recovered bodies, and a
-    compilation that has not caught up would otherwise put 1451 back over 1455 —
-    which on a page families are reading is not a display bug.
+    Deaths never go down. A compilation that has not caught up must not put an
+    older body board back over the reviewed toll — which on a page families
+    are reading is not a display bug.
 
-    Other groups may fall: uncontacted drops as people are found.
+    Other groups may fall: uncontacted drops as people are found. A group
+    marked do_not_raise will not accept a higher live total. That is how the
+    Mangsir declaration (1,370 still listed) stays up when the bulletin is
+    still heading the pre-declaration 5,285.
 
     A panel whose parts do not add up to its stated total is left as reviewed,
     including the overlapping air-rescue rows. The bulletin's air KPI has
@@ -49,6 +52,12 @@ def should_overlay(
     if total is None or not isinstance(total, (int, float)):
         return False
     if live.get("id") == "deaths" and reviewed and total < (reviewed.get("total") or 0):
+        return False
+    if (
+        reviewed
+        and reviewed.get("do_not_raise")
+        and total > (reviewed.get("total") or 0)
+    ):
         return False
     return _summed(live) == total
 
