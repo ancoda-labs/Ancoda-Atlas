@@ -1,14 +1,39 @@
 {
   "id": "relief-received",
-  "_comment": "Cash in the Prime Minister's Disaster Relief Fund. OPMCM PMDRF, 28 Bhadra 17:00 — nine-bank NPR stock Rs 9,995,024,994 (MoF published total). Pre-flood Rs 2,082,422,405; net post-flood that closes with this stock Rs 7,912,602,589. Published gross post-flood collections Rs 8,912,602,589 before the Rs 1 billion release. Nine bank rows on the bulletin sum to Rs 9,725,289,993 (Rs 269,735,001 below the published MoF total — headline carries the MoF figure). USD 23,441,854 @ 152.59; total-available label Rs 13,572,017,563. Name-transfer, NCHL, PhonePe, foreign pledges, in-kind and IFRC are not this bank stock.",
-  "as_of": "2026-09-13T17:00:00+05:45",
-  "as_of_label_en": "28 Bhadra 17:00 (OPMCM PMDRF / Ministry of Finance)",
-  "as_of_label_ne": "२८ भदौ १७:०० (प्रधानमन्त्री कार्यालय / अर्थ मन्त्रालय)",
+  "_comment": "Cash in the Prime Minister's Disaster Relief Fund. OPMCM weekly briefing, 18 Mangsir 2083 morning — Rs 18,835,871,174 collected (Kantipur and Kathmandu Press). Gorkhapatra printed 59 lakh instead of 58 lakh (Rs 18,835,971,174); the headline uses the figure two papers share. The same briefing says Rs 1 billion of that amount was released to the disaster management fund. It does not publish a post-release balance, a bank split, or a pre-flood split, so those are not invented. The 28 Bhadra nine-bank NPR stock Rs 9,995,024,994 is an earlier floor, kept aside. Central-fund releases and partner cash are separate channels and are not added onto this stock.",
+  "as_of": "2026-12-04T00:00:00+05:45",
+  "as_of_label_en": "18 Mangsir morning (OPMCM weekly briefing)",
+  "as_of_label_ne": "१८ मंसिर बिहान (प्रधानमन्त्री कार्यालयको साप्ताहिक ब्रिफिङ)",
   "sources": [
     {
       "group": "bank",
-      "label": "OPMCM PMDRF daily deposit (28 Bhadra 17:00) — nine-bank NPR Rs 9.99bn + USD 23.4m ≈ Rs 13.57bn available",
+      "label": "OPMCM via Kantipur (18 Mangsir morning) — Rs 18,835,871,174 in the PM Disaster Relief Fund; Rs 1 billion released to the disaster management fund",
+      "url": "https://ekantipur.com/news/2026/12/04/1883-billion-58-million-collected-in-prime-ministers-disaster-relief-fund-54-43.html"
+    },
+    {
+      "group": "bank",
+      "label": "OPMCM via Kathmandu Press (18 Mangsir) — same Rs 18,835,871,174",
+      "url": "https://kathmandupress.com/detail/132550"
+    },
+    {
+      "group": "bank",
+      "label": "OPMCM via Gorkhapatra (18 Mangsir) — prints Rs 18,835,971,174 (59 lakh; one lakh above Kantipur). Not used as the headline.",
+      "url": "https://www.gorkhapatraonline.com/news/231540"
+    },
+    {
+      "group": "bank",
+      "label": "OPMCM PMDRF daily deposit (28 Bhadra 17:00) — earlier nine-bank NPR Rs 9.99bn, superseded as the floor",
       "url": "https://nirajbhusal.github.io/rasuwa-flood-bulletin/donate.html#aid"
+    },
+    {
+      "group": "disbursed",
+      "label": "NDRRMA (27 November) — Rs 50 crore 1 lakh from the central fund for families of the missing",
+      "url": "https://ndrrma.gov.np/en/news/249"
+    },
+    {
+      "group": "disbursed",
+      "label": "Ratopati (5 December) — partners had distributed Rs 480 million of a Rs 1.22 billion multipurpose-cash target by 1 December",
+      "url": "https://english.ratopati.com/story/89606/480-million-distributed-to-those-affected-by-rasuwa-bhotekoshi-floods"
     },
     {
       "group": "bank",
@@ -99,31 +124,11 @@
   "headline": [
     {
       "id": "pm-fund",
-      "value": 9995024994,
+      "value": 18835871174,
       "tone": "positive",
       "label_en": "In the PM Disaster Relief Fund",
       "label_ne": "प्रधानमन्त्री दैवी प्रकोप उद्धार कोषमा",
-      "source": "OPMCM / PMDRF",
-      "unit_en": "NPR",
-      "unit_ne": "रु."
-    },
-    {
-      "id": "since-flood",
-      "value": 7912602589,
-      "tone": "positive",
-      "label_en": "Collected after the flood (net of Rs 1bn release)",
-      "label_ne": "विपद्पछि संकलित (१ अर्ब निकासा घटाएर)",
-      "source": "OPMCM / PMDRF",
-      "unit_en": "NPR",
-      "unit_ne": "रु."
-    },
-    {
-      "id": "already-held",
-      "value": 2082422405,
-      "tone": "warning",
-      "label_en": "Already in the fund before the flood",
-      "label_ne": "विपद्अघि मौज्दात",
-      "source": "OPMCM / PMDRF",
+      "source": "OPMCM",
       "unit_en": "NPR",
       "unit_ne": "रु."
     }
@@ -131,35 +136,35 @@
   "breakdowns": [
     {
       "id": "pm-fund",
-      "total": 9995024994,
-      "title_en": "MoF stock (28 Bhadra 17:00)",
-      "title_ne": "अर्थ मन्त्रालय मौज्दात (२८ भदौ १७:००)",
+      "total": 18835871174,
+      "title_en": "OPMCM briefing (18 Mangsir morning)",
+      "title_ne": "प्रधानमन्त्री कार्यालय ब्रिफिङ (१८ मंसिर बिहान)",
       "tone": "positive",
-      "caption_en": "Nine-bank NPR stock Rs 9.99 billion (OPMCM PMDRF, 28 Bhadra 17:00). Pre-flood Rs 2,082,422,405; net post-flood Rs 7,912,602,589. Gross post-flood collections Rs 8,912,602,589 before the Rs 1 billion release. Bank rows sum to Rs 9,725,289,993; headline uses the published MoF total. USD separate; total-available label Rs 13.57 billion.",
-      "caption_ne": "नौ-बैंक NPR मौज्दात रु. ९ अर्ब ९९ करोड ५० लाख २४ हजार ९९४ (२८ भदौ १७:००)। विपद्अघि रु. 2,082,422,405; नेट विपद्पछि रु. 7,912,602,589। बैंक पङ्क्ति योग रु. 9,725,289,993 — शीर्षक MoF जम्मा। कुल उपलब्ध रु. १३ अर्ब ५७ करोड।",
-      "do_not_merge_en": "The Rs 2.08 billion already in the fund is inside the 9.99 billion, not on top of it. USD 23.44 million is not part of the Nepali-rupee total; the 'total available' label Rs 13,572,017,563 is NPR stock plus USD equivalent — not a second cash pile. Name-transfer, NCHL, PhonePe, foreign pledges, World Bank and IFRC are not this bank stock.",
-      "do_not_merge_ne": "विपद्अघिको मौज्दात ९.९९ अर्बभित्र छ, माथि होइन। डलर नेपाली जम्मामा होइन। नाम-हस्तान्तरण, NCHL, फोनपे, वैदेशिक घोषणा, विश्व बैंक र आईएफआरसी यो बैंक मौज्दात होइनन्।",
+      "caption_en": "Rs 18,835,871,174 collected in the Prime Minister’s Disaster Relief Fund, OPMCM weekly briefing, 18 Mangsir morning (Kantipur; Kathmandu Press prints the same). Gorkhapatra prints Rs 18,835,971,174 — one lakh higher — and is not the headline. The briefing says Rs 1 billion of this amount was released to the disaster management fund. It does not publish the balance after that release, so Atlas does not subtract it.",
+      "caption_ne": "प्रधानमन्त्री दैवी प्रकोप उद्धार कोषमा रु. १८,८३,५८,७१,१७४ जम्मा, १८ मंसिर बिहानको साप्ताहिक ब्रिफिङ (कान्तिपुर; काठमाडौं प्रेस उही)। गोरखापत्रले रु. १८,८३,५९,७१,१७४ छापेको छ — एक लाख बढी — शीर्षक होइन। ब्रिफिङले यसमध्ये एक अर्ब विपद् व्यवस्थापन कोषमा निकासा भएको भन्छ। निकासापछिको मौज्दात प्रकाशित छैन, त्यसैले एट्लसले घटाउँदैन।",
+      "do_not_merge_en": "The 28 Bhadra nine-bank stock of Rs 9.99 billion, its USD aside, the pre-flood Rs 2.08 billion and the post-flood split are an earlier table — not added onto Rs 18.84 billion. The Rs 1 billion release is part of this briefing, not a second pile. Name-transfer, NCHL, PhonePe, foreign pledges, central-fund releases, partner cash, World Bank and IFRC are not this figure.",
+      "do_not_merge_ne": "२८ भदौको नौ-बैंक रु. ९.९९ अर्ब, त्यसको डलर, विपद्अघिको रु. २.०८ अर्ब र विपद्पछिको विभाजन अघिल्लो तालिका हो — रु. १८.८४ अर्बमाथि जोडिँदैन। एक अर्ब निकासा यही ब्रिफिङको अंश हो, दोस्रो थुप्रो होइन। नाम-हस्तान्तरण, NCHL, फोनपे, वैदेशिक घोषणा, केन्द्रीय कोषको निकासा, साझेदार नगद, विश्व बैंक र आईएफआरसी यो अंक होइनन्।",
       "items": [
         {
-          "label_en": "Nine-bank NPR stock",
-          "label_ne": "नौ-बैंक नेपाली मौज्दात",
-          "value": 9995024994,
+          "label_en": "Collected, OPMCM briefing",
+          "label_ne": "जम्मा, प्रधानमन्त्री कार्यालय ब्रिफिङ",
+          "value": 18835871174,
           "unit_en": "NPR",
           "unit_ne": "रु."
         }
       ],
       "aside": [
         {
-          "label_en": "USD accounts (~Rs 3.58 billion at 152.59)",
-          "label_ne": "डलर खाता (~रु. 3.58 अर्ब, दर १५२.५९)",
+          "label_en": "28 Bhadra USD accounts (~Rs 3.58 billion at 152.59)",
+          "label_ne": "२८ भदौ डलर खाता (~रु. 3.58 अर्ब, दर १५२.५९)",
           "value": 23441854,
           "unit_en": "USD",
           "unit_ne": "USD",
           "exclusive": true
         },
         {
-          "label_en": "Total available label (NPR stock + USD equivalent)",
-          "label_ne": "कुल उपलब्ध लेबल (NPR + USD समकक्ष)",
+          "label_en": "28 Bhadra total-available label (NPR stock + USD)",
+          "label_ne": "२८ भदौ कुल उपलब्ध लेबल (NPR + USD)",
           "value": 13572017563,
           "unit_en": "NPR",
           "unit_ne": "रु.",
@@ -207,8 +212,8 @@
       "tone": "warning",
       "caption_en": "UK $6.79m + US $3.6m + OCHA $3.2m + South Korea $1m + ADB $5m + UAE $10m + Jensen Huang $10m. These are pledges and contributions announced outside the published rupee balance, not cash counted in the Prime Minister's fund table.",
       "caption_ne": "बेलायत $६.७९ मि. + अमेरिका $३.६ मि. + ओसीएचए $३.२ मि. + दक्षिण कोरिया $१ मि. + एडीबी $५ मि. + युएई $१० मि. + जेन्सेन ह्वाङ $१० मि.। यी प्रकाशित रुपैयाँ मौज्दातबाहिरका घोषणा/योगदान हुन्, कोषको तालिकामा गनिएको नगद होइनन्।",
-      "do_not_merge_en": "Not added to the Rs 9.99 billion. World Bank Rs 25 billion and the IFRC CHF 25 million appeal are separate lines, not inside this $39.59 million. ADB $5m and UAE $10m are pledges, not cash received. UAE's 83-tonne flight is inside the $10m package, not on top of it. Jensen Huang's $10m (about Rs 1.51 billion) is a contribution to the Prime Minister's fund that the published rupee balance does not yet carry — count it once, here.",
-      "do_not_merge_ne": "रु. ९ अर्ब ९९ करोडमा जोडिँदैन। विश्व बैंक २५ अर्ब र आईएफआरसी CHF २५ मिलियन अपिल यो $३९.५९ मिलियनभित्र होइनन्। एडीबी $५ मिलियन र युएई $१० मिलियन घोषणा हुन्, आएको नगद होइनन्। युएईको ८३ टन उडान $१० मिलियनभित्र छ, माथि होइन। जेन्सेन ह्वाङको $१० मिलियन (करिब रु. १.५१ अर्ब) प्रधानमन्त्री कोषमा गएको योगदान हो जुन प्रकाशित रुपैयाँ मौज्दातले अझै समेटेको छैन — एक पटक, यहीँ गन्नुहोस्।",
+      "do_not_merge_en": "Not added to the Rs 18,835,871,174. The 18 Mangsir briefing does not itemise these dollars, so they stay here and are not added again. World Bank Rs 25 billion and the IFRC CHF 25 million appeal are separate lines, not inside this $39.59 million. ADB $5m and UAE $10m are pledges, not cash received. UAE's 83-tonne flight is inside the $10m package, not on top of it. Jensen Huang's $10m is counted once, here.",
+      "do_not_merge_ne": "रु. १८,८३,५८,७१,१७४ मा जोडिँदैन। १८ मंसिरको ब्रिफिङले यी डलर छुट्याएको छैन, त्यसैले यहीँ रहन्छन् र फेरि जोडिँदैनन्। विश्व बैंक २५ अर्ब र आईएफआरसी CHF २५ मिलियन अपिल यो $३९.५९ मिलियनभित्र होइनन्। एडीबी $५ मिलियन र युएई $१० मिलियन घोषणा हुन्। युएईको ८३ टन उडान $१० मिलियनभित्र छ। जेन्सेन ह्वाङको $१० मिलियन एक पटक, यहीँ।",
       "items": [
         {
           "label_en": "United Kingdom (FCDO)",
@@ -340,8 +345,8 @@
       "value": 1000000000,
       "unit_en": "NPR",
       "unit_ne": "रु.",
-      "detail_en": "OPMCM, 16 Bhadra — Rs 1 billion released. The 28 Bhadra MoF bank stock of Rs 9.99 billion is after that release.",
-      "detail_ne": "प्रधानमन्त्री कार्यालय, १६ भदौ — एक अर्ब निकासा। २८ भदौको मौज्दात रु. ९.९९ अर्ब त्यो निकासापछिको हो।"
+      "detail_en": "OPMCM, 18 Mangsir morning: Rs 1 billion of the Rs 18,835,871,174 was released to the disaster management fund. The briefing does not publish the balance after that release. The 16 Bhadra decision to send Rs 1 billion is the same release, not a second billion.",
+      "detail_ne": "प्रधानमन्त्री कार्यालय, १८ मंसिर बिहान: रु. १८,८३,५८,७१,१७४ मध्ये एक अर्ब विपद् व्यवस्थापन कोषमा निकासा। निकासापछिको मौज्दात प्रकाशित छैन। १६ भदौको एक अर्ब पठाउने निर्णय यही निकासा हो, दोस्रो अर्ब होइन।"
     },
     {
       "id": "palika-135m",
@@ -380,8 +385,78 @@
       "value": 11055626971,
       "unit_en": "NPR",
       "unit_ne": "रु.",
-      "detail_en": "Rs 11.06 billion combined on 20 Bhadra. Superseded as the NPR bank floor by the 28 Bhadra MoF stock of Rs 9.99 billion — not added onto it.",
-      "detail_ne": "संयुक्त रु. ११.०६ अर्ब। २८ भदौ मौज्दातले NPR तल्ला प्रतिस्थापन।"
+      "detail_en": "Rs 11.06 billion combined on 20 Bhadra. Superseded as the NPR floor by the 18 Mangsir briefing of Rs 18,835,871,174 — not added onto it.",
+      "detail_ne": "संयुक्त रु. ११.०६ अर्ब। १८ मंसिरको ब्रिफिङले NPR तल्ला प्रतिस्थापन।"
+    },
+    {
+      "id": "mof-28-bhadra-stock",
+      "label_en": "28 Bhadra nine-bank NPR stock",
+      "label_ne": "२८ भदौ नौ-बैंक NPR मौज्दात",
+      "value": 9995024994,
+      "unit_en": "NPR",
+      "unit_ne": "रु.",
+      "detail_en": "Earlier MoF total, 28 Bhadra 17:00. Superseded as the floor by the 18 Mangsir briefing. Bank rows on the bulletin summed to Rs 9,725,289,993. Not added onto Rs 18.84 billion.",
+      "detail_ne": "अघिल्लो अर्थ मन्त्रालय जम्मा, २८ भदौ १७:००। १८ मंसिरको ब्रिफिङले तल्ला प्रतिस्थापन। बुलेटिनका बैंक पङ्क्ति रु. ९,७२५,२८९,९९३। रु. १८.८४ अर्बमाथि जोडिँदैन।"
+    },
+    {
+      "id": "since-flood-28-bhadra",
+      "label_en": "Collected after the flood, 28 Bhadra net",
+      "label_ne": "विपद्पछि संकलित, २८ भदौ नेट",
+      "value": 7912602589,
+      "unit_en": "NPR",
+      "unit_ne": "रु.",
+      "detail_en": "Net of the Rs 1 billion release, inside the 28 Bhadra stock only. The 18 Mangsir briefing does not republish this split.",
+      "detail_ne": "एक अर्ब निकासा घटाएको नेट, २८ भदौको मौज्दातभित्र मात्र। १८ मंसिरको ब्रिफिङले यो विभाजन फेरि छापेको छैन।"
+    },
+    {
+      "id": "already-held-pre-flood",
+      "label_en": "Already in the fund before the flood",
+      "label_ne": "विपद्अघि मौज्दात",
+      "value": 2082422405,
+      "unit_en": "NPR",
+      "unit_ne": "रु.",
+      "detail_en": "Inside the 28 Bhadra stock, not a component of the 18 Mangsir total. The new briefing does not say how much of Rs 18.84 billion was already held.",
+      "detail_ne": "२८ भदौको मौज्दातभित्र, १८ मंसिरको जम्माको अंश होइन। नयाँ ब्रिफिङले रु. १८.८४ अर्बमध्ये कति विपद्अघि थियो भन्दैन।"
+    },
+    {
+      "id": "cdmc-missing-relief",
+      "label_en": "Central fund to districts, families of the missing",
+      "label_ne": "केन्द्रीय कोषबाट जिल्ला, बेपत्ताका परिवार",
+      "value": 500100000,
+      "unit_en": "NPR",
+      "unit_ne": "रु.",
+      "detail_en": "NDRRMA, 27 November: Rs 50 crore 1 lakh (Rs 500,100,000) from the Central Disaster Management Fund to district funds, for families of the missing, on the same terms as the deceased. Districts named: Rasuwa, Nuwakot, Sindhupalchok, Dadeldhura, Jumla, Nawalparasi (Bardaghat Susta East), Kanchanpur. Not PM-fund cash. Later press cites about Rs 57 crore, Rs 60 crore (NDRRMA spokesperson via Nepal Daily) and Rs 569.5 million (Ratopati, 5 December) for this channel — those are not added onto Rs 500,100,000.",
+      "detail_ne": "एनडीआरआरएमए, २७ नोभेम्बर: केन्द्रीय विपद् व्यवस्थापन कोषबाट जिल्ला कोषमा रु. ५० करोड १ लाख (रु. ५०,०१,००,०००), बेपत्ताका परिवारलाई मृतकसरह। रसुवा, नुवाकोट, सिन्धुपाल्चोक, डडेल्धुरा, जुम्ला, नवलपरासी (ब.सु.पू.), कञ्चनपुर। प्रधानमन्त्री कोषको नगद होइन। पछिल्ला प्रेसले यही च्यानलमा करिब ५७ करोड, ६० करोड र ५६.९५ करोड भनेका छन् — ती रु. ५० करोड १ लाखमाथि जोडिँदैनन्।"
+    },
+    {
+      "id": "cdmc-41-local",
+      "label_en": "Central fund to 41 local levels",
+      "label_ne": "४१ स्थानीय तहमा केन्द्रीय कोष",
+      "value": 245000000,
+      "unit_en": "NPR",
+      "unit_ne": "रु.",
+      "detail_en": "NDRRMA, same 27 November notice: Rs 24.5 crore already released to 41 local levels declared crisis-hit by the Bhotekoshi, Budhi Gandaki and Kali Gandaki floods. Not the Rs 13.5 crore PM-fund line, and not the missing-family release.",
+      "detail_ne": "एनडीआरआरएमए, सोही २७ नोभेम्बर सूचना: भोटेकोशी, बुढीगण्डकी र कालीगण्डकीबाट संकटग्रस्त घोषित ४१ स्थानीय तहलाई रु. २४.५ करोड पहिले नै निकासा। प्रधानमन्त्री कोषको १३.५ करोड होइन, र बेपत्ता-परिवार निकासा होइन।"
+    },
+    {
+      "id": "partner-cash-dec",
+      "label_en": "Partner multipurpose cash distributed by 1 December",
+      "label_ne": "साझेदार बहुउद्देश्यीय नगद, १ डिसेम्बरसम्म",
+      "value": 480000000,
+      "unit_en": "NPR",
+      "unit_ne": "रु.",
+      "detail_en": "Ratopati, 5 December, citing NDRRMA: Rs 480 million distributed by 1 December in Rasuwa, Nuwakot, Dhading and Gorkha. Target Rs 1.22 billion; Rs 740 million still to go (480 + 740 = 1,220). Not government cash, and not added to the 27 November partner figure below.",
+      "detail_ne": "रातोपाटी, ५ डिसेम्बर, एनडीआरआरएमएको हवाला: १ डिसेम्बरसम्म रसुवा, नुवाकोट, धादिङ र गोरखामा रु. ४८ करोड वितरण। लक्ष्य रु. १.२२ अर्ब; बाँकी रु. ७४ करोड। सरकारी नगद होइन, र तलको २७ नोभेम्बरको साझेदार अंकमाथि जोडिँदैन।"
+    },
+    {
+      "id": "partner-cash-nov",
+      "label_en": "Partner multipurpose cash, 27 November reading",
+      "label_ne": "साझेदार बहुउद्देश्यीय नगद, २७ नोभेम्बर",
+      "value": 296175000,
+      "unit_en": "NPR",
+      "unit_ne": "रु.",
+      "detail_en": "NDRRMA, 27 November: 10 partner organisations had distributed Rs 29 crore 61 lakh 75 thousand to households in 12 local levels of Rasuwa, Nuwakot and Dhading. Earlier reading of the same partner channel as the Rs 480 million — not added onto it.",
+      "detail_ne": "एनडीआरआरएमए, २७ नोभेम्बर: १० साझेदार संस्थाले रसुवा, नुवाकोट र धादिङका १२ स्थानीय तहमा रु. २९ करोड ६१ लाख ७५ हजार वितरण गरिसकेका। रु. ४८ करोडको अघिल्लो पढाइ — त्यसमाथि जोडिँदैन।"
     }
   ]
 }

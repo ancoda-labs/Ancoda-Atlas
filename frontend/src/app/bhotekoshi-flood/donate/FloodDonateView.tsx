@@ -164,7 +164,7 @@ const EXCLUSIVE_GROUPS: Array<{
       en: 'Disbursements and local allocations. Count once; not extra cash received.',
       ne: 'निकासा र स्थानीय विनियोजन। एक पटक मात्र; थप आएको नगद होइन।',
     },
-    ids: ['pm-fund-send-1bn', 'palika-135m'],
+    ids: ['pm-fund-send-1bn', 'palika-135m', 'cdmc-missing-relief', 'cdmc-41-local', 'partner-cash-dec', 'partner-cash-nov'],
   },
   {
     id: 'outside',
@@ -179,10 +179,17 @@ const EXCLUSIVE_GROUPS: Array<{
     id: 'earlier',
     title: { en: 'Earlier OPMCM totals', ne: 'अघिल्ला प्रधानमन्त्री कार्यालयका जम्मा' },
     blurb: {
-      en: 'Older or combined figures. The 22 Bhadra nine-bank stock above is the cash floor.',
-      ne: 'पुराना वा संयुक्त अंक। माथिको २२ भदौ नौ-बैंक मौज्दात नगद तल्ला हो।',
+      en: 'Older or combined figures. The 18 Mangsir briefing above is the cash floor.',
+      ne: 'पुराना वा संयुक्त अंक। माथिको १८ मंसिर ब्रिफिङ नगद तल्ला हो।',
     },
-    ids: ['opmcm-20-bhadra-combined', 'opmcm-combined-speech', 'opmcm-usd-speech'],
+    ids: [
+      'mof-28-bhadra-stock',
+      'since-flood-28-bhadra',
+      'already-held-pre-flood',
+      'opmcm-20-bhadra-combined',
+      'opmcm-combined-speech',
+      'opmcm-usd-speech',
+    ],
   },
 ];
 
