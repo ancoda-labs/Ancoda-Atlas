@@ -140,14 +140,15 @@ class TarkaProvider(OpenAICompatibleProvider):
         reasoning_effort: str | None = None,
         **config: Any,
     ):
+        # Older deployments still pin Tarka's retired chat model in LLM_MODEL.
+        if model == "qwen3.8-flash-next":
+            model = "inkling-2-mini"
         super().__init__(api_key=api_key, model=model, **config)
         # api.tarka.ai is not Tarka. It resolves to a parked host whose
         # certificate does not match, so every call died in the TLS handshake
         # before this was corrected. The published base is tarka.rest.
         self.base_url = (base_url or "https://tarka.rest/v1").rstrip("/")
-        # qwen*-flash/next ids think before they write. Without a low effort
-        # cap the whole max_tokens budget goes to hidden reasoning and the
-        # translation comes back empty with finish_reason "length".
+        # Leave room in the token budget for the translated answer.
         self.reasoning_effort = reasoning_effort or "low"
 
     def build_body(self, system_prompt, user_message, max_tokens, json):
