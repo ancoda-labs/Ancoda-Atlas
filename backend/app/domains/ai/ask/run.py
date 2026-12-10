@@ -59,12 +59,12 @@ def tarka_provider() -> TarkaProvider | None:
 
 def sandbox_status(client_key: str) -> dict[str, Any]:
     provider = _tarka()
-    configured = bool(provider and provider.is_configured)
+    model = provider.model if provider and provider.is_configured else None
     left = remaining_for(client_key)
     return {
         "sandbox": True,
-        "tarka": configured,
-        "model": (settings.LLM_MODEL or DEFAULT_MODEL) if configured else None,
+        "tarka": bool(model),
+        "model": model,
         "remaining": {"hour": left.hour, "globalHour": left.globalHour},
     }
 
@@ -295,7 +295,7 @@ async def run_ask_turn(
         "lang": result["lang"] or source_lang,
         "translated": translated,
         "usedModel": translated,
-        "model": (settings.LLM_MODEL or DEFAULT_MODEL) if translated else None,
+        "model": provider.model if translated else None,
         "fellBackFrom": None if translated else requested.code,
         "remaining": {"hour": left.hour, "globalHour": left.globalHour},
     }

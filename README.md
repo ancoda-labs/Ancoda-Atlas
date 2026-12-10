@@ -385,16 +385,18 @@ Set `LLM_PROVIDER` to one of: `anthropic`, `openai`, `gemini`, `codex`,
 
 > [!IMPORTANT]
 > **Tarka has no default model, and the wrong one fails silently.**
-> Its catalogue at `https://tarka.rest/v1/models` mixes chat, OCR, speech and
-> TTS ids behind one endpoint. Measured against the translation prompt the desk
-> actually sends, on a live 18-item flood brief:
+> Set `LLM_MODEL=inkling-2-mini` to use Inkling 2 Mini. Atlas also routes
+> existing Tarka configurations pinned to `qwen3.8-flash-next` to this model.
+>
+> The catalogue at `https://tarka.rest/v1/models` mixes chat, OCR, speech and
+> TTS ids behind one endpoint. The table shows how the Himalaya models
+> handled the desk's translation prompt on a live 18-item flood brief.
 >
 > | Model | Translates? |
 > |---|---|
-> | `himalaya-gemma-4-q8` | **Yes** — English, French and Japanese all clean. Use this one. |
+> | `himalaya-gemma-4-q8` | **Yes** — English, French and Japanese all clean. |
 > | `himalaya-gemma-4-bf16` | Mostly, but romanises Maithili instead of writing the script |
 > | `himalaya-q8` · `himalaya-bf16` | **No.** Returns the input verbatim for every target language |
-> | `qwen3.8-flash-next` | **No.** Answers with null content after ~40s |
 >
 > Even the good one is unreliable per call: six attempts each came back
 > `Japanese 5/6`, `French 3/6`, `Maithili 2/6`, `English 1/6` usable, failing by

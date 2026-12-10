@@ -166,6 +166,18 @@ class TestGroqReasoning:
 
 
 class TestTarka:
+    @pytest.mark.parametrize(
+        ("configured", "expected"),
+        [
+            ("qwen3.8-flash-next", "inkling-2-mini"),
+            ("inkling-2-mini", "inkling-2-mini"),
+            ("himalaya-gemma-4-q8", "himalaya-gemma-4-q8"),
+        ],
+    )
+    def test_chat_request_uses_the_active_model(self, configured, expected):
+        body = TarkaProvider(api_key="k", model=configured).build_body("sys", "user", 4096, True)
+        assert body["model"] == expected
+
     def test_a_missing_model_is_an_explicit_error(self):
         """The id is not guessable, so failing clearly beats failing at the host."""
         with pytest.raises(RuntimeError, match="LLM_MODEL is not set"):

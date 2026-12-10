@@ -1,10 +1,13 @@
 """The AI layer: reads, insights, and the sandbox's refusals."""
 
+import httpx
 import pytest
+import respx
 
+from app.core.config import settings
 from app.domains.ai import ideas
 from app.domains.ai.ask import compose, policy, rate_limit, view
-from app.domains.ai.ask.run import run_ask_turn
+from app.domains.ai.ask.run import run_ask_turn, sandbox_status
 from app.domains.ai.insights import needs_translation
 from app.domains.ai.languages import find_language, is_wire_language
 
@@ -252,6 +255,23 @@ _SNAP = {
 
 
 class TestTurn:
+    @respx.mock
+    async def test_status_and_translated_turn_report_the_active_model(self, monkeypatch):
+        monkeypatch.setattr(settings, "LLM_API_KEY", "test-key")
+        monkeypatch.setattr(settings, "LLM_MODEL", "qwen3.8-flash-next")
+        monkeypatch.setattr(settings, "LLM_BASE_URL", "https://tarka.test/v1")
+        monkeypatch.setattr(rate_limit, "_global", rate_limit.Bucket())
+        monkeypatch.setattr(rate_limit, "_by_key", {})
+        message = {"content": '{"text":"Je ne peux pas prédire la suite."}'}
+        respx.post("https://tarka.test/v1/chat/completions").mock(
+            return_value=httpx.Response(200, json={"choices": [{"message": message}]})
+        )
+
+        assert sandbox_status("client")["model"] == "inkling-2-mini"
+        turn = await run_ask_turn("Will the lake burst again?", "fr", "client", _SNAP)
+        assert turn["translated"] is True
+        assert turn["model"] == "inkling-2-mini"
+
     async def test_a_refusal_never_reaches_a_model(self, monkeypatch):
         """Decided before the provider, the budget, or the data."""
 

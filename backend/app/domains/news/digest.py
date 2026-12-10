@@ -272,7 +272,7 @@ async def _translate_once(
     provider: LLMProvider, draft: dict[str, Any], target: str
 ) -> dict[str, Any] | None:
     """One attempt. None means it did not produce a usable translation."""
-    # Reasoning hosts (Tarka qwen*-flash/next) spend part of the budget thinking.
+    # Reasoning models spend part of the budget thinking.
     # A full four-bullet Nepali brief at max_tokens=900 returns truncated JSON
     # with finish_reason length — headline never parses, and the reader sits on
     # "Reading…" until axios gives up. Cap the payload and raise the ceiling.
