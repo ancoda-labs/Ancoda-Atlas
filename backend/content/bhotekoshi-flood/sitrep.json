@@ -1,10 +1,26 @@
 {
   "id": "sitrep",
-  "_comment": "Reviewed floor for the Rasuwa-Bhotekoshi flood. Deaths currently NDRRMA / MoHA, 17 Ashwin board (369+232+222+204+236+79+73+38+2 Kathmandu in treatment = 1455; PTI 11 Oct attributes the same 1,455 / 5,285 to NDRRMA). The 4 Ashwin floor carried Nuwakot 236 / Rasuwa 203; every 17-24 Ashwin source labels them Rasuwa 236 / Nuwakot 204, so the earlier pair was most likely transposed. Uncontacted about 5,285 — the board heads it that way (Republica, 26 Sep, NDRRMA); published parts (Rasuwa local 1,674 + Rasuwa other 1,840 + Nuwakot local 657 + Nuwakot other 590 + foreign 636) are exclusive labels and must not be added into a false closing sum; handed-over remains (112) are a cut label; holding-district labels (1,113 across 21 centres: Rasuwa 805 · Nuwakot 187 · Dhading 121, NDRRMA via Republica 26 Sep) are separate. Currently in treatment 7 (NDRRMA via Republica, 26 Sep): NDRRMA also publishes security-force medical care 10,988 as a label — not a flood-injury total. The bulletin's 17 Ashwin in-treatment panel (3 at 19 hospitals) does not read as one figure and is not used. Earlier SitRep #14 hospital 344 / discharged 290 is history on this board. Deployed 21,022 (later boards head 20,929 and then 20,477 with no agency split; the army/police/armed-police parts still add to 21,022) / NDRRMA rescued graphic 13,795. The ten-minute cycle reads nirajbhusal.github.io/rasuwa-flood-bulletin and merge_sitrep replaces a group only when its parts add up; a failed scrape leaves these numbers standing. Deaths never go down — Nepal Police (1,367 dead / 4,077 missing on the bulletin's police panel) is a separate running count, and a lagging compilation must not put 1,451 back over NDRRMA 1455. The overview also shows live government figures beside this grid (BIPAD corridor incidents, NDRRMA rescued-persons totals, OPMCM portal counters); those come straight from the portals and are never merged into these numbers. Two rules govern edits. (1) Never sum across groups that the source keeps apart - the `exclusive` flags and `do_not_merge` notes exist because several of these counts overlap, and adding them would invent casualties. (2) Every breakdown must sum to its own stated total; app/domains/flood/merge.py re-adds them at load and the page shows a warning if either stops reconciling. Do not add Tibet or India's dead onto Nepal's 1455. Uncontacted (NDRRMA toll) is not the OPMCM family missing-person report count — those are separate filings and must never be added together.",
-  "as_of": "2026-10-03T19:00:00+05:45",
-  "as_of_label_en": "17 Ashwin, 19:00 (NDRRMA / MoHA board)",
-  "as_of_label_ne": "१७ असोज, १९:०० (एनडीआरआरएमए / गृह बोर्ड)",
+  "_comment": "Reviewed floor for the Rasuwa-Bhotekoshi flood. Deaths are the NDRRMA legal total of 4,027 on 17 Mangsir 2083 (112 identified remains handed over + 3,915 declared dead by the Cabinet on 15 Mangsir: 3,292 Nepali + 623 foreign). That is not the 17 Ashwin recovered-body board of 1,455, which stays on the bodies-recovered card and must not be added. Uncontacted still listed: 1,370 (prior board about 5,285 minus 3,915 declared). do_not_raise stops the stale bulletin from painting 5,285 back over 1,370. OnlineKhabar’s 4,760 (1,468 + 3,292 Nepali only) is a different arithmetic and is aside only. Historical body board: 17 Ashwin (369+232+222+204+236+79+73+38+2 Kathmandu in treatment = 1455; PTI 11 Oct attributes the same 1,455 / 5,285 to NDRRMA). The 4 Ashwin floor carried Nuwakot 236 / Rasuwa 203; every 17-24 Ashwin source labels them Rasuwa 236 / Nuwakot 204, so the earlier pair was most likely transposed. Uncontacted about 5,285 — the board heads it that way (Republica, 26 Sep, NDRRMA); published parts (Rasuwa local 1,674 + Rasuwa other 1,840 + Nuwakot local 657 + Nuwakot other 590 + foreign 636) are exclusive labels and must not be added into a false closing sum; handed-over remains (112) are a cut label; holding-district labels (1,113 across 21 centres: Rasuwa 805 · Nuwakot 187 · Dhading 121, NDRRMA via Republica 26 Sep) are separate. Currently in treatment 7 (NDRRMA via Republica, 26 Sep): NDRRMA also publishes security-force medical care 10,988 as a label — not a flood-injury total. The bulletin's 17 Ashwin in-treatment panel (3 at 19 hospitals) does not read as one figure and is not used. Earlier SitRep #14 hospital 344 / discharged 290 is history on this board. Deployed 21,022 (later boards head 20,929 and then 20,477 with no agency split; the army/police/armed-police parts still add to 21,022) / NDRRMA rescued graphic 13,795. The ten-minute cycle reads nirajbhusal.github.io/rasuwa-flood-bulletin and merge_sitrep replaces a group only when its parts add up; a failed scrape leaves these numbers standing. Deaths never go down — Nepal Police (1,367 dead / 4,077 missing on the bulletin's police panel) is a separate running count, and a lagging compilation must not put 1,451 back over NDRRMA 1455. The overview also shows live government figures beside this grid (BIPAD corridor incidents, NDRRMA rescued-persons totals, OPMCM portal counters); those come straight from the portals and are never merged into these numbers. Two rules govern edits. (1) Never sum across groups that the source keeps apart - the `exclusive` flags and `do_not_merge` notes exist because several of these counts overlap, and adding them would invent casualties. (2) Every breakdown must sum to its own stated total; app/domains/flood/merge.py re-adds them at load and the page shows a warning if either stops reconciling. Do not add Tibet or India's dead onto Nepal's 1455. Uncontacted (NDRRMA toll) is not the OPMCM family missing-person report count — those are separate filings and must never be added together.",
+  "as_of": "2026-12-03T13:12:00+05:45",
+  "as_of_label_en": "17 Mangsir 2083 (NDRRMA — Cabinet declaration of 15 Mangsir)",
+  "as_of_label_ne": "१७ मंसिर २०८३ (एनडीआरआरएमए — १५ मंसिरको मन्त्रिपरिषद् निर्णय)",
   "sources": [
+    {
+      "label": "NDRRMA Chief Executive Dharmaraj Upreti via Nepal Daily (17 Mangsir: 3,915 declared dead, recognised total 4,027, 1,370 still listed, 1,478 remains of which 112 identified)",
+      "url": "https://nepaldaily.com/news/35135"
+    },
+    {
+      "label": "NDRRMA recommendation (10 Mangsir: 3,292 Nepali + 623 foreign = 3,915) — the Cabinet decided on 15 Mangsir",
+      "url": "https://ndrrma.gov.np/np/news/248"
+    },
+    {
+      "label": "Nepal News (16 Mangsir: Cabinet of 15 Mangsir declared 3,915 dead, 3,292 Nepali and 623 foreign)",
+      "url": "https://nepalnews.com/2026/12/02/3915-people-missing-in-bhotekoshi-floods-declared-dead/"
+    },
+    {
+      "label": "OnlineKhabar (18 Mangsir: 3,292 Nepali declarations + earlier 1,468 = 4,760 — a different arithmetic, not the NDRRMA 4,027)",
+      "url": "https://www.onlinekhabar.com/2026/12/2070750/the-missing-persons-of-the-bhotekoshi-flood-have-been-declared-dead-and-the-path-to-relief-and-documentation-has-finally-opened"
+    },
     {
       "label": "NDRRMA via Rasuwa flood bulletin (17 Ashwin board, district split that closes 1455 / ~5,285 uncontacted / 13,795 rescued)",
       "url": "https://nirajbhusal.github.io/rasuwa-flood-bulletin/"
@@ -165,11 +181,11 @@
   "headline": [
     {
       "id": "deaths",
-      "value": 1455,
+      "value": 4027,
       "tone": "critical",
-      "label_en": "Deaths",
-      "label_ne": "मृत्यु",
-      "source": "NDRRMA / MoHA"
+      "label_en": "Deaths recognised",
+      "label_ne": "मृत्यु मानिएको",
+      "source": "NDRRMA"
     },
     {
       "id": "injured",
@@ -181,12 +197,11 @@
     },
     {
       "id": "uncontacted",
-      "value": 5285,
-      "approximate": true,
+      "value": 1370,
       "tone": "critical",
-      "label_en": "Uncontacted",
-      "label_ne": "सम्पर्कविहीन",
-      "source": "NDRRMA / MoHA"
+      "label_en": "Still uncontacted",
+      "label_ne": "अझै सम्पर्कविहीन",
+      "source": "NDRRMA"
     },
     {
       "id": "heli",
@@ -208,12 +223,68 @@
   "breakdowns": [
     {
       "id": "deaths",
-      "total": 1455,
-      "title_en": "Deaths",
-      "title_ne": "मृत्यु",
+      "total": 4027,
+      "title_en": "Deaths recognised",
+      "title_ne": "मृत्यु मानिएको",
       "tone": "critical",
-      "caption_en": "NDRRMA / MoHA, 17 Ashwin board, by district, including recovered remains. Eight districts sum to 1,453; Kathmandu 2 died in treatment closes 1,455. Chitwan 369; Rasuwa 236; Nuwakot 204; Dhading 73. The 4 Ashwin floor showed Nuwakot 236 / Rasuwa 203 — every later source labels the pair the other way round. Earlier 4 Ashwin was 1,451. Do not add Tibet or India's dead (Nepal Police keeps a separate running count — 1,457 on 24 Ashwin — that is not this floor).",
-      "caption_ne": "एनडीआरआरएमए / गृह, १७ असोज बोर्ड, जिल्लाअनुसार, विभिन्न मानव अङ्ग सहित। आठ जिल्लाको योग १,४५३; काठमाडौंमा उपचारका क्रममा २ जोड्दा १,४५५। चितवन ३६९, रसुवा २३६, नुवाकोट २०४, धादिङ ७३। ४ असोजको फ्लोरमा नुवाकोट २३६ / रसुवा २०३ थियो — पछिका सबै स्रोतले उल्टो लेबल गरेका छन्। अघिल्लो ४ असोजमा १,४५१। प्रहरीको छुट्टै गणना (२४ असोज १,४५७) यो फ्लोर होइन।",
+      "caption_en": "NDRRMA Chief Executive Dharmaraj Upreti, 17 Mangsir 2083, on the Cabinet decision of 15 Mangsir. Recognised deaths 4,027 = 112 identified remains handed to families + 3,915 missing persons declared dead (3,292 Nepali in 48 districts + 623 foreign nationals from 19 countries). The 17 Ashwin recovered-body board of 1,455 is a separate card. 1,478 remains were found; 1,366 of them are still unidentified and are not inside this 4,027. OnlineKhabar’s 4,760 adds an earlier confirmed figure of 1,468 to the 3,292 Nepali declarations only.",
+      "caption_ne": "एनडीआरआरएमएका प्रमुख कार्यकारी धर्मराज उप्रेती, १७ मंसिर २०८३, १५ मंसिरको मन्त्रिपरिषद् निर्णयबारे। मानिएको मृत्यु ४,०२७ = परिवारलाई बुझाइएका ११२ पहिचान भएका अवशेष + मृत घोषणा ३,९१५ (४८ जिल्लाका नेपाली ३,२९२ + १९ देशका विदेशी ६२३)। १७ असोजको शव बोर्ड १,४५५ छुट्टै कार्ड हो। फेला परेका अवशेष १,४७८ मध्ये १,३६६ अझै पहिचान भएका छैनन् र यो ४,०२७ भित्र छैनन्। अनलाइनखबरको ४,७६० ले अघिल्लो पुष्टि १,४६८ मा नेपाली घोषणा ३,२९२ मात्र जोडेको हो।",
+      "do_not_merge_en": "Do not add the 1,478 recovered remains, the 1,455 body board, the 1,366 unidentified remains, or OnlineKhabar’s 4,760 onto 4,027. Those counts overlap. Published district parts (Rasuwa 1,538, Nuwakot 631, Sindhupalchok 218, and others across 47 districts) do not close on 4,027 or 3,292, so they are not a breakdown. A country list of the 623 foreigners that sums to 621 is not used.",
+      "do_not_merge_ne": "फेला परेका १,४७८, शव बोर्ड १,४५५, पहिचान बाँकी १,३६६, वा अनलाइनखबरको ४,७६० लाई ४,०२७ माथि नजोड्नुहोस्। ती गणना दोहोरिन्छन्। जिल्लागत अंश (रसुवा १,५३८, नुवाकोट ६३१, सिन्धुपाल्चोक २१८, ४७ जिल्ला) ४,०२७ वा ३,२९२ मा बन्द हुँदैन, त्यसैले विभाजन होइन। ६२३ विदेशीको देश सूची जोड्दा ६२१ हुन्छ — प्रयोग गरिएको छैन।",
+      "items": [
+        {
+          "label_en": "Nepali missing declared dead",
+          "label_ne": "मृत्यु घोषणा · नेपाली",
+          "value": 3292
+        },
+        {
+          "label_en": "Foreign missing declared dead",
+          "label_ne": "मृत्यु घोषणा · विदेशी",
+          "value": 623
+        },
+        {
+          "label_en": "Identified remains handed over",
+          "label_ne": "पहिचान गरी हस्तान्तरण",
+          "value": 112
+        }
+      ],
+      "aside": [
+        {
+          "label_en": "Recovered remains (physical count)",
+          "label_ne": "फेला परेका शव तथा अङ्ग",
+          "value": 1478,
+          "exclusive": true
+        },
+        {
+          "label_en": "Remains still unidentified",
+          "label_ne": "पहिचान बाँकी शव तथा अङ्ग",
+          "value": 1366,
+          "exclusive": true
+        },
+        {
+          "label_en": "OnlineKhabar arithmetic (1,468 + 3,292 Nepali)",
+          "label_ne": "अनलाइनखबर अंकगणित (१,४६८ + नेपाली ३,२९२)",
+          "value": 4760,
+          "exclusive": true
+        },
+        {
+          "label_en": "17 Ashwin body board (separate card)",
+          "label_ne": "१७ असोज शव बोर्ड (छुट्टै कार्ड)",
+          "value": 1455,
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "bodies-recovered",
+      "total": 1455,
+      "title_en": "Recovered-body board (17 Ashwin)",
+      "title_ne": "शव बोर्ड (१७ असोज)",
+      "tone": "critical",
+      "caption_en": "NDRRMA / MoHA, 17 Ashwin board, by district, including recovered remains. Eight districts sum to 1,453; Kathmandu 2 died in treatment closes 1,455. Not the Mangsir legal total of 4,027 — do not add them. Chitwan 369; Rasuwa 236; Nuwakot 204; Dhading 73. The 4 Ashwin floor showed Nuwakot 236 / Rasuwa 203 — every later source labels the pair the other way round.",
+      "caption_ne": "एनडीआरआरएमए / गृह, १७ असोज बोर्ड, जिल्लाअनुसार। आठ जिल्लाको योग १,४५३; काठमाडौंमा उपचारका क्रममा २ जोड्दा १,४५५। मंसिरको कानुनी जम्मा ४,०२७ होइन — नजोड्नुहोस्। चितवन ३६९, रसुवा २३६, नुवाकोट २०४, धादिङ ७३।",
+      "do_not_merge_en": "A recovered-body board. The 4,027 recognised total already accounts for identified remains separately. Do not add 1,455 onto 4,027, and do not add Tibet or India's dead.",
+      "do_not_merge_ne": "शव बोर्ड। ४,०२७ ले पहिचान भएका अवशेष छुट्टै समेट्छ। १,४५५ लाई ४,०२७ माथि नजोड्नुहोस्।",
       "items": [
         {
           "label_en": "Chitwan",
@@ -260,14 +331,6 @@
           "label_ne": "काठमाडौं (उपचारका क्रममा)",
           "value": 2
         }
-      ],
-      "aside": [
-        {
-          "label_en": "Identified remains handed over",
-          "label_ne": "पहिचान गरी हस्तान्तरण",
-          "value": 112,
-          "exclusive": true
-        }
       ]
     },
     {
@@ -278,8 +341,8 @@
       "tone": "warning",
       "caption_en": "NDRRMA via Republica, 26 September — 7 injured currently in treatment. NDRRMA also publishes medical care provided by security agencies, 10,988, as a label; Atlas keeps it exclusive — treatments delivered are not flood injuries. Earlier 4 Ashwin was 15 across 5 hospitals; SitRep #14 hospitalised 344 / discharged 290 is history on this board.",
       "caption_ne": "एनडीआरआरएमए (रिपब्लिका, २६ सेप्टेम्बर) — हाल उपचाररत ७। सुरक्षा निकायबाट उपचार 10,988 लेबल मात्र; एट्लसले exclusive राख्छ। अघिल्लो ४ असोज ५ अस्पतालमा १५; SitRep #14 अस्पताल ३४४ / डिस्चार्ज २९० इतिहास।",
-      "do_not_merge_en": "Deaths in care are already inside the 1,455 deaths — do not add 7 onto 1,455. Security-force medical care 10,988 is not the in-treatment hospital figure.",
-      "do_not_merge_ne": "उपचारका क्रममा मरेका 1,455 मृत्युभित्र छन् — 7 माथि नजोड्नुहोस्। सुरक्षा निकाय उपचार 10,988 अस्पतालका हाल उपचाररत होइन।",
+      "do_not_merge_en": "This 7 is the 26 September in-treatment board, not a December figure. Do not add it onto the 4,027 recognised deaths. Security-force medical care 10,988 is not the in-treatment hospital figure.",
+      "do_not_merge_ne": "यो ७ सेप्टेम्बर २६ को उपचाररत बोर्ड हो, मंसिरको अंक होइन। ४,०२७ माथि नजोड्नुहोस्। सुरक्षा निकाय उपचार 10,988 अस्पतालका हाल उपचाररत होइन।",
       "items": [
         {
           "label_en": "Currently in treatment",
@@ -304,25 +367,38 @@
     },
     {
       "id": "uncontacted",
-      "total": 5285,
-      "title_en": "Uncontacted",
-      "title_ne": "सम्पर्कविहीन",
+      "total": 1370,
+      "do_not_raise": true,
+      "title_en": "Still uncontacted",
+      "title_ne": "अझै सम्पर्कविहीन",
       "tone": "critical",
-      "caption_en": "NDRRMA / MoHA, 17 Ashwin board — about 5,285 (the same figure NDRRMA gave Republica on 26 September). Official uncontacted toll, not OPMCM family missing-person reports. Rasuwa/Nuwakot/foreign parts are exclusive labels — do not add into a false sum. Holding districts (1,113 across 21 centres: Rasuwa 805 · Nuwakot 187 · Dhading 121, 26 September) and Nepal Police missing are separate collections. Handed-over 112 is a cut label. Earlier 4 Ashwin ~5,786.",
-      "caption_ne": "एनडीआरआरएमए / गृह, १७ असोज बोर्ड — करिब 5,285। आधिकारिक सम्पर्कविहीन, पोर्टलका परिवार रिपोर्ट होइन। होल्डिङ 1113 (२१ सेन्टर: रसुवा 805 · नुवाकोट 187 · धादिङ 121, २६ सेप्टेम्बर) र प्रहरीको बेपत्ता छुट्टै। हस्तान्तरण 112 कट्टी लेबल। अघिल्लो ४ असोज करिब ५,७८६।",
-      "do_not_merge_en": "OPMCM portal missing-person reports, Hello Sarkar, Madhesh Police, the tourist list and holding-district labels are separate collections — filings or other tallies, not this toll. Do not add the Rasuwa, Nuwakot and foreign labels on top of about 5,285.",
-      "do_not_merge_ne": "ओपीएमसीएम पोर्टलका हराएका व्यक्तिका रिपोर्ट, हेलो सरकार, मधेश प्रहरी, पर्यटक सूची र होल्डिङ लेबल छुट्टै संकलन हुन्। रसुवा, नुवाकोट र विदेशी लेबल करिब 5,285 माथि नजोड्नुहोस्।",
+      "caption_en": "NDRRMA Chief Executive, 17 Mangsir: of the about 5,285 previously uncontacted, 3,915 were declared dead on 15 Mangsir, and 1,370 remain on the missing list. Not a new census, and not OPMCM family missing-person reports. The Rasuwa, Nuwakot and foreign labels below are the old board — do not add them. The bulletin still heads 5,285; do_not_raise keeps that stale board from replacing 1,370.",
+      "caption_ne": "एनडीआरआरएमए प्रमुख कार्यकारी, १७ मंसिर: अघिल्लो करिब ५,२८५ सम्पर्कविहीनमध्ये १५ मंसिरमा ३,९१५ लाई मृत घोषणा गरियो, र १,३७० अझै सूचीमा छन्। नयाँ जनगणना होइन, र ओपीएमसीएमका परिवार रिपोर्ट होइन। तलका रसुवा, नुवाकोट र विदेशी लेबल पुरानो बोर्डका हुन् — नजोड्नुहोस्। बुलेटिनले अझै ५,२८५ देखाउँछ; do_not_raise ले त्यो बासी बोर्डले १,३७० नहटाओस्।",
+      "do_not_merge_en": "OPMCM portal missing-person reports, Hello Sarkar, Madhesh Police, the tourist list and holding-district labels are separate collections. Do not add the old Rasuwa, Nuwakot and foreign labels, or the prior 5,285 board, onto 1,370.",
+      "do_not_merge_ne": "ओपीएमसीएम पोर्टलका रिपोर्ट, हेलो सरकार, मधेश प्रहरी, पर्यटक सूची र होल्डिङ लेबल छुट्टै संकलन हुन्। पुराना रसुवा, नुवाकोट र विदेशी लेबल, वा अघिल्लो ५,२८५ बोर्ड, १,३७० माथि नजोड्नुहोस्।",
       "items": [
         {
-          "label_en": "Reported uncontacted",
-          "label_ne": "जनाइएको सम्पर्कविहीन",
-          "value": 5285
+          "label_en": "Still on the missing list",
+          "label_ne": "अझै बेपत्ता सूचीमा",
+          "value": 1370
         }
       ],
       "aside": [
         {
-          "label_en": "Rasuwa — local citizens",
-          "label_ne": "रसुवा · स्थानीय",
+          "label_en": "Prior uncontacted board (about 5,285)",
+          "label_ne": "अघिल्लो सम्पर्कविहीन बोर्ड (करिब ५,२८५)",
+          "value": 5285,
+          "exclusive": true
+        },
+        {
+          "label_en": "Declared dead from that board",
+          "label_ne": "त्यही बोर्डबाट मृत्यु घोषणा",
+          "value": 3915,
+          "exclusive": true
+        },
+        {
+          "label_en": "Rasuwa — local citizens (old board)",
+          "label_ne": "रसुवा · स्थानीय (पुरानो बोर्ड)",
           "value": 1674,
           "exclusive": true
         },
@@ -501,8 +577,8 @@
       "tone": "warning",
       "caption_en": "As of 14:15, 27 August. Male 341, female 327. Nepali 127, foreign 541.",
       "caption_ne": "२७ अगस्ट, १४:१५ सम्म। पुरुष ३४१, महिला ३२७। नेपाली १२७, विदेशी ५४१।",
-      "do_not_merge_en": "A separate collection from the official uncontacted figure of about 5,285. Not added to it.",
-      "do_not_merge_ne": "आधिकारिक सम्पर्कविहीन करिब ५,२८५ भन्दा छुट्टै संकलन। त्यसमा जोडिँदैन।",
+      "do_not_merge_en": "A separate collection from the 1,370 still listed and from the old 5,285 board. Not added to either.",
+      "do_not_merge_ne": "अझै सूचीमा रहेका १,३७० र पुरानो ५,२८५ बोर्डभन्दा छुट्टै संकलन। दुवैमा जोडिँदैन।",
       "items": [
         {
           "label_en": "India",
@@ -562,8 +638,8 @@
       "title_en": "Security personnel uncontacted",
       "title_ne": "सम्पर्कविहीन सुरक्षाकर्मी",
       "tone": "critical",
-      "caption_en": "Inside the Rasuwa uncontacted part on the 28 Bhadra 19:00 board (army 45 + police 12 + armed police 26). Already counted inside the official uncontacted total, not on top of it.",
-      "caption_ne": "२८ भदौ १९:०० को रसुवा सम्पर्कविहीन अंशभित्र (सेना ४५ + प्रहरी २५ + सशस्त्र १२)। आधिकारिक सम्पर्कविहीन जम्मामा पहिल्यै समावेश, माथि होइन।",
+      "caption_en": "Inside the Rasuwa uncontacted part on the 28 Bhadra 19:00 board (army 45 + police 25 + armed police 12 = 82). That board is not the 1,370 still listed in Mangsir — do not add these 82 onto 1,370.",
+      "caption_ne": "२८ भदौ १९:०० को रसुवा सम्पर्कविहीन अंशभित्र (सेना ४५ + प्रहरी २५ + सशस्त्र १२ = ८२)। त्यो बोर्ड मंसिरको १,३७० होइन — यी ८२ लाई १,३७० माथि नजोड्नुहोस्।",
       "items": [
         {
           "label_en": "Army",
@@ -726,8 +802,8 @@
       "id": "pm-fund-send",
       "title_en": "Rs 1 billion from the PM fund, to be sent",
       "title_ne": "प्रधानमन्त्री कोषबाट एक अर्ब पठाइने",
-      "body_en": "The Prime Minister's Disaster Relief Fund operating committee decided on 16 Bhadra to send Rs 1 billion immediately to flood-affected areas. That is a disbursement from the fund, not extra cash on top of the Rs 8.46 billion already in the banks. Source: Office of the Prime Minister on nepal.gov.np.",
-      "body_ne": "प्रधानमन्त्री दैवी प्रकोप उद्धार कोष सञ्चालन समितिले १६ भदौमा बाढी प्रभावित क्षेत्रमा एक अर्ब तत्काल पठाउने निर्णय गरेको छ। यो कोषबाट बाहिरिने रकम हो, बैंकमा रहेको ८ अर्ब ४६ करोडमाथि थप होइन। स्रोत: प्रधानमन्त्री कार्यालय, nepal.gov.np।"
+      "body_en": "OPMCM’s 18 Mangsir morning briefing put Rs 18,835,871,174 in the Prime Minister’s Disaster Relief Fund, and said Rs 1 billion of that had been released to the disaster management fund. The 16 Bhadra decision to send Rs 1 billion is the earlier release. Neither figure is added on top of the other. The full cash panel is on the donate page.",
+      "body_ne": "प्रधानमन्त्री कार्यालयको १८ मंसिर बिहानको ब्रिफिङले प्रधानमन्त्री दैवी प्रकोप उद्धार कोषमा रु. १८,८३,५८,७१,१७४ जम्मा भएको र त्यसमध्ये एक अर्ब विपद् व्यवस्थापन कोषमा निकासा भएको बतायो। १६ भदौको एक अर्ब पठाउने निर्णय अघिल्लो निकासा हो। दुवै अंक एकअर्कामाथि जोडिँदैनन्। पूरा नगद प्यानल दान पृष्ठमा छ।"
     },
     {
       "id": "palika-transfers",
@@ -797,8 +873,8 @@
   "missing_found": {
     "title_en": "Missing and found",
     "title_ne": "हराएका र भेटिएका",
-    "do_not_merge_en": "Public reports, not official figures. Lists stay separate and names are not merged across them. The official uncontacted figure stays about 5,326 — do not add these family filings onto that NDRRMA toll.",
-    "do_not_merge_ne": "सार्वजनिक रिपोर्ट, आधिकारिक तथ्यांक होइनन्। सूची छुट्टै रहन्छन् र नाम मिसाइँदैन। आधिकारिक सम्पर्कविहीन करिब ५,३२६ रहन्छ — यी परिवारका रिपोर्ट त्यसमा नजोड्नुहोस्।",
+    "do_not_merge_en": "Public reports, not official figures. Lists stay separate and names are not merged across them. NDRRMA’s remaining missing list is 1,370 after the 15 Mangsir declarations — do not add these family filings onto that list or onto the old 5,285 board.",
+    "do_not_merge_ne": "सार्वजनिक रिपोर्ट, आधिकारिक तथ्यांक होइनन्। सूची छुट्टै रहन्छन् र नाम मिसाइँदैन। १५ मंसिरको घोषणापछि एनडीआरआरएमएको बाँकी सूची १,३७० हो — यी परिवारका रिपोर्ट त्यसमा वा पुरानो ५,२८५ बोर्डमा नजोड्नुहोस्।",
     "missing": [
       {
         "id": "form",
